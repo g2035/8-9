@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\g2035\Desktop\8.9work\Project_char\main.cpp(7,9): warning C4305: “=”: 从“double”到“float”截断
+C:\Users\g2035\Desktop\8.9work\Project_char\main.cpp(8,9): warning C4305: “=”: 从“double”到“float”截断
+  Project_char.vcxproj -> C:\Users\g2035\Desktop\8.9work\Project_char\x64\Debug\P.exe
